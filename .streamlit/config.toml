@@ -1,0 +1,9 @@
+[theme]
+primaryColor = "#7c3aed" # Deep Purple Accent
+backgroundColor = "#0f172a" # Deep Slate Background
+secondaryBackgroundColor = "#1e293b" # Sidebar Background
+textColor = "#f8fafc" # Slate White Text
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
