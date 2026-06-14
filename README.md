@@ -25,15 +25,33 @@ they can cause operational disruptions and business impact.
 
 This project provides a centralized AI-powered monitoring dashboard to identify and troubleshoot such issues efficiently.
 
----
+👨‍💻 Team Members
 
-# 👨‍💻 Team Members
+Name| Role
+Aravindh Kumar Petlu| Dashboard Development, Anomaly Detection, Documentation
+Nandhini Poli| Database Design, Data Processing
+Rajeswari Pokala| Testing, Validation, AI Insights Support
 
-| Name | Role |
-|--------|--------|
-| Aravindh Kumar | Developer |
+Contribution Summary
 
----
+- Aravindh Kumar Petlu
+  
+  - Developed the Streamlit dashboard
+  - Implemented anomaly detection logic
+  - Created visualizations and metrics
+  - Prepared project documentation
+
+- Nandhini Poli
+  
+  - Assisted in database design and data storage
+  - Supported execution log management
+  - Helped with backend integration
+
+- Rajeswari Pokala
+  
+  - Assisted in testing and validation
+  - Supported AI insights implementation
+  - Helped review and verify project outputs
 
 # ✨ Features Implemented
 
